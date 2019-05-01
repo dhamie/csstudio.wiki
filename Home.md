@@ -9,3 +9,4 @@ Players can move freely across the screen.
 The goal of the game is for players to man a spacecraft, dodge all asteroids and destroy all enemy spacecrafts along its path while racking up points to be at the top of the leader-boards table.
 
 # Design Values
+* Experience: Mission to Mother Moon is a mobile single player endless runner game that puts players in the captain role's of a ship and smartly and strategically destroying all types of enemies on the screen while amassing point, hoping to top the leader-board.
