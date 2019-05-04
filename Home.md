@@ -30,4 +30,13 @@ Decisions would be made in real time with players clearly seeing different forms
 * Asteroids
 * Bullets
 
+# Interface and Controls
+* Controls: The player would be able to control their spacecraft by using a finger to touch the 2D pixelated spacecraft on the screen and moving their finger around the screen. The spacecraft would follow the player's finger movement which would be within the bounds of the phone screen.
+
+* Screen: The view of the game is a top down view game and players spacecraft would start be spawned at the bottom of the screen when game-play starts.
+
+# Platforms
+* Android
+* iOS
+
 
