@@ -9,4 +9,9 @@ This stage involved the actual development of the game. Some items already acqui
 *  Implementation of player’s Spacecraft: This involved the addition of the spacecraft the player would be able to control into the project, setting of the movement parameters and speed for the spacecraft and implementation of the shooting mechanic for the spacecraft.
 * Implementation of enemy spacecrafts and asteroids: his involved the addition of the enemy spacecrafts into the project, the implementation of a simple AI that chases and attacks the player's space craft. Also implementation of random generation of the asteroid asset that would damage the player upon collision.
 
+This stage involved implementing the basic assets required for the project, showcasing the important functionalities of the project. The stage also involved a play-testing session where a small amount of people where required to test the project and give suitable feedback. 
+
+# Beta Stage
+This stage involved a follow-up of the feedback gotten from play-testers and implementation of some other requirements of the project. Bug fixes and appropriate changes were made with the changed been motivated by play-testers response to the project.
+
  
