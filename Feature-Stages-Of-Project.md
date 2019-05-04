@@ -1,1 +1,5 @@
-wip
+# Initiation Stage
+The initiation page is the start of the project. This involved exploring the idea in which market research, game genre research and so on was carried out. This stage outlined the reason this project was picked, how feasible the project would be, the amount of time required to execute and release the the whole project, how much would be required from investors to complete the project, what platform the project would run on, design goals, pros and cons of the project and how much the project would sell on the market.
+
+# Definition Stage
+This stage involved the listing out and gathering of the necessary requirements for the project. Tools like the _Unity_ software and assets such as the pixelated images for the project were sorted out and prepared before the development phase of the project. The design aspect of the project was extensively looked into and sorted out with limitations for the design of the project being taken into account. The also stage was concerned with the conditions to be met for the project and appropriate steps where taken to successfully clear out the conditions. 
