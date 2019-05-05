@@ -1,1 +1,1 @@
-WIP ![](https://github.com/dhamie/csstudio/blob/master/Assets/sprites/darkPurple.png.meta)
+WIP ![](game.png)
