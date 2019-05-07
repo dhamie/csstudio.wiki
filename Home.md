@@ -35,6 +35,9 @@ Decisions would be made in real time with players clearly seeing different forms
 
 * Screen: The view of the game is a top down view game and players spacecraft would start be spawned at the bottom of the screen when game-play starts.
 
+# Target Audience
+This game would be targeted to kids from age 10 upwards. It is mainly targeted at the working class during their transporting to and from work, with the game giving the working class a means of escaping the sometimes boring journey to work and taking their time in enjoying their time for a little period.
+
 # Platforms
 * Android
 * iOS
